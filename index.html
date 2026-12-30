@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candeal, panadería de masa madre</title>
+<meta name="description" content="Panadería de barrio: hogazas de masa madre, bollería de mantequilla y encargos para recoger en tienda.">
+<meta name="theme-color" content="#292622">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23292622'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' text-anchor='middle' fill='%23d8cbb8'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="hero" id="inicio">
+  <div class="hero-foto"><img src="img/portada-amasando-1280.jpg" srcset="img/portada-amasando-960.jpg 960w, img/portada-amasando-1280.jpg 1280w, img/portada-amasando-1920.jpg 1920w" sizes="100vw" width="5154" height="3441" alt="Manos amasando pan sobre una mesa enharinada" fetchpriority="high"></div>
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="#inicio" aria-label="Candeal, inicio">C</a>
+    <button class="boton nav-abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <div class="nav-menu" id="menu">
+      <a href="#pan">El pan</a>
+      <a href="#obrador">Obrador</a>
+      <a href="#hornadas">Hornadas</a>
+      <a href="#visita">Visítanos</a>
+      <a class="boton nav-encargo" href="#encargos">Hacer un encargo<span class="cuenta" hidden></span></a>
+    </div>
+  </nav>
+  <div class="hero-pie">
+    <div class="hero-linea">
+      <p class="hero-lema">Pan de masa madre, hecho sin prisa y vendido el mismo día.</p>
+      <a class="boton" href="#encargos">Encargar pan</a>
+    </div>
+    <h1 class="hero-nombre">Candeal</h1>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="intro ancho">
+    <h2 class="receta"><span>Harina,</span> <span>agua,</span> <span>sal</span> <span>y tiempo</span></h2>
+    <p>No hay más ingredientes en nuestras hogazas. Lo que cambia de un pan a otro es la harina, la mano y las horas que lo dejamos en paz.</p>
+  </section>
+
+  <div class="marquesina">
+    <div class="marquesina-pista"><div><span>Hogaza de centeno</span><span>Trenza de cardamomo</span><span>Barra de masa madre</span><span>Cruasán de almendra</span><span>Pan de molde integral</span><span>Bizcochito de cacao</span></div><div aria-hidden="true"><span>Hogaza de centeno</span><span>Trenza de cardamomo</span><span>Barra de masa madre</span><span>Cruasán de almendra</span><span>Pan de molde integral</span><span>Bizcochito de cacao</span></div></div>
+    <button class="enlace marquesina-pausa" type="button" aria-pressed="false">Pausar</button>
+  </div>
+
+  <section class="pan ancho" id="pan">
+    <h2 class="titular">Lo que sale del&nbsp;horno</h2>
+    <div class="piezas">
+        <article class="pieza pieza-a" data-producto>
+          <div class="pieza-foto"><img src="img/hogaza-centeno-1280.jpg" srcset="img/hogaza-centeno-960.jpg 960w, img/hogaza-centeno-1280.jpg 1280w, img/hogaza-centeno-1920.jpg 1920w" sizes="(min-width: 60rem) 50vw, 100vw" width="4032" height="3024" alt="Hogaza redonda de corteza oscura con greñado en forma de hoja" loading="lazy"></div>
+          <div class="pieza-texto">
+            <h3 data-nombre>Hogaza de centeno</h3>
+            <p class="precio"><span data-precio>5,20 €</span> / 800 g</p>
+            <p class="pieza-desc">Corteza oscura y miga húmeda. Aguanta varios días en su bolsa.</p>
+          </div>
+        </article>
+        <article class="pieza pieza-b" data-producto>
+          <div class="pieza-foto"><img src="img/hogaza-trigo-1280.jpg" srcset="img/hogaza-trigo-960.jpg 960w, img/hogaza-trigo-1280.jpg 1280w, img/hogaza-trigo-1920.jpg 1920w" sizes="(min-width: 60rem) 50vw, 100vw" width="2996" height="2528" alt="Hogaza de trigo enharinada y greñada en cuadrícula" loading="lazy"></div>
+          <div class="pieza-texto">
+            <h3 data-nombre>Hogaza de trigo</h3>
+            <p class="precio"><span data-precio>4,60 €</span> / 800 g</p>
+            <p class="pieza-desc">La de todos los días, marcada a cuchilla en cuadros.</p>
+          </div>
+        </article>
+        <article class="pieza pieza-c" data-producto>
+          <div class="pieza-foto"><img src="img/cruasan-almendra-1280.jpg" srcset="img/cruasan-almendra-960.jpg 960w, img/cruasan-almendra-1280.jpg 1280w, img/cruasan-almendra-1920.jpg 1920w" sizes="(min-width: 60rem) 33vw, 100vw" width="8160" height="6144" alt="Cruasán de almendra con azúcar glas sobre un plato" loading="lazy"></div>
+          <div class="pieza-texto">
+            <h3 data-nombre>Cruasán de almendra</h3>
+            <p class="precio"><span data-precio>2,80 €</span> / unidad</p>
+            <p class="pieza-desc">Relleno de crema de almendra y horneado dos veces.</p>
+          </div>
+        </article>
+        <article class="pieza pieza-d" data-producto>
+          <div class="pieza-foto"><img src="img/trenza-cardamomo-1280.jpg" srcset="img/trenza-cardamomo-960.jpg 960w, img/trenza-cardamomo-1280.jpg 1280w, img/trenza-cardamomo-1920.jpg 1920w" sizes="(min-width: 60rem) 33vw, 100vw" width="4124" height="2840" alt="Bollos trenzados de cardamomo en un cuenco" loading="lazy"></div>
+          <div class="pieza-texto">
+            <h3 data-nombre>Trenza de cardamomo</h3>
+            <p class="precio"><span data-precio>2,40 €</span> / unidad</p>
+            <p class="pieza-desc">Masa de mantequilla, anudada a mano una a una.</p>
+          </div>
+        </article>
+        <article class="pieza pieza-e" data-producto>
+          <div class="pieza-foto"><img src="img/bizcochito-cacao-1280.jpg" srcset="img/bizcochito-cacao-960.jpg 960w, img/bizcochito-cacao-1280.jpg 1280w, img/bizcochito-cacao-1920.jpg 1920w" sizes="(min-width: 60rem) 33vw, 100vw" width="4496" height="3000" alt="Bizcochitos marmolados de cacao sobre una bandeja oscura" loading="lazy"></div>
+          <div class="pieza-texto">
+            <h3 data-nombre>Bizcochito de cacao</h3>
+            <p class="precio"><span data-precio>1,60 €</span> / unidad</p>
+            <p class="pieza-desc">Marmolado, pequeño y pensado para el café.</p>
+          </div>
+        </article>
+    </div>
+    <div class="mostrador">
+      <h3>También en el mostrador</h3>
+      <ul>
+          <li data-producto><span data-nombre>Barra de masa madre</span><span>250 g</span><span class="precio" data-precio>1,40 €</span></li>
+          <li data-producto><span data-nombre>Panecillo rústico</span><span>90 g</span><span class="precio" data-precio>0,70 €</span></li>
+          <li data-producto><span data-nombre>Pan de molde integral</span><span>600 g</span><span class="precio" data-precio>4,20 €</span></li>
+          <li data-producto><span data-nombre>Empanada de verduras</span><span>La ración</span><span class="precio" data-precio>3,50 €</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="obrador" id="obrador">
+    <div class="obrador-foto"><img src="img/masa-madre-1280.jpg" srcset="img/masa-madre-960.jpg 960w, img/masa-madre-1280.jpg 1280w, img/masa-madre-1920.jpg 1920w" sizes="(min-width: 60rem) 50vw, 100vw" width="2362" height="3215" alt="Tarro de masa madre burbujeante sobre fondo oscuro" loading="lazy"></div>
+    <div class="obrador-texto">
+      <h2 class="titular">La masa madre trabaja de&nbsp;noche</h2>
+      <dl>
+        <div><dt>Refrescar</dt><dd>Damos de comer al cultivo con harina y agua hasta que dobla su tamaño.</dd></div>
+        <div><dt>Reposar</dt><dd>La masa fermenta en frío toda la noche. Ahí gana sabor y se vuelve más ligera.</dd></div>
+        <div><dt>Hornear</dt><dd>De madrugada, sobre piedra y con vapor, para que la corteza cruja.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="hornadas ancho" id="hornadas">
+    <div class="hornadas-cabeza">
+      <h2 class="titular">Llega cuando está&nbsp;caliente</h2>
+      <p id="estado" role="status">De martes a domingo, a estas horas.</p>
+    </div>
+    <div class="hornadas-cuerpo">
+    <ol class="horario">
+      <li data-hora="07:00"><time datetime="07:00">7:00</time><h3>Hogazas y barras</h3><p>La primera hornada, la más grande del día.</p></li>
+      <li data-hora="09:00"><time datetime="09:00">9:00</time><h3>Bollería</h3><p>Cruasanes, trenzas y bizcochitos.</p></li>
+      <li data-hora="11:30"><time datetime="11:30">11:30</time><h3>Barras para comer</h3><p>Segunda tanda, a tiempo para la mesa.</p></li>
+      <li data-hora="17:00" data-no-domingo><time datetime="17:00">17:00</time><h3>Pan de la tarde</h3><p>Panecillos y molde. Los domingos no hay.</p></li>
+    </ol>
+      <div class="hornadas-foto" aria-hidden="true">
+        <img data-foto="07:00" src="img/hogaza-centeno-960.jpg" srcset="img/hogaza-centeno-960.jpg 960w, img/hogaza-centeno-1280.jpg 1280w" sizes="40vw" width="4032" height="3024" alt="" loading="lazy">
+        <img data-foto="09:00" src="img/trenza-cardamomo-960.jpg" srcset="img/trenza-cardamomo-960.jpg 960w, img/trenza-cardamomo-1280.jpg 1280w" sizes="40vw" width="4124" height="2840" alt="" loading="lazy">
+        <img data-foto="11:30" src="img/hogaza-trigo-960.jpg" srcset="img/hogaza-trigo-960.jpg 960w, img/hogaza-trigo-1280.jpg 1280w" sizes="40vw" width="2996" height="2528" alt="" loading="lazy">
+        <img data-foto="17:00" src="img/panecillos-960.jpg" srcset="img/panecillos-960.jpg 960w, img/panecillos-1280.jpg 1280w" sizes="40vw" width="8688" height="5607" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="encargos" id="encargos">
+    <div class="ancho">
+      <h2 class="titular">Te lo guardamos</h2>
+      <noscript><p>Para encargar, llámanos por teléfono o pasa por la tienda.</p></noscript>
+      <form id="form-encargo" novalidate>
+        <fieldset class="encargo-piezas">
+          <legend>Elige tus piezas</legend>
+          <ul id="lista-encargo"></ul>
+        </fieldset>
+        <div class="encargo-datos">
+          <p class="encargo-total"><span>Total aproximado</span><output id="total">0,00 €</output></p>
+          <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required></div>
+          <div class="campo-doble">
+            <div class="campo"><label for="dia">Día de recogida</label><input id="dia" name="dia" type="date" required></div>
+            <div class="campo"><label for="hora">Hora</label><select id="hora" name="hora"></select></div>
+          </div>
+          <p class="error" id="error" role="alert"></p>
+          <button class="boton" type="submit">Enviar por WhatsApp</button>
+          <p class="nota">Se paga al recoger, en la tienda.</p>
+          <div class="resumen" id="resumen" tabindex="-1" hidden><p id="resumen-aviso"></p><pre id="resumen-texto"></pre></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- RESEÑAS: oculta hasta tener opiniones reales. Rellena las tarjetas y quita el atributo "hidden". -->
+  <section class="resenas ancho" id="resenas" hidden>
+    <h2 class="titular">Lo que dicen en el&nbsp;barrio</h2>
+    <div class="resenas-fila">
+        <article class="resena">
+          <p class="fuente">Google</p>
+          <div class="estrellas" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></div>
+          <p>Texto de la reseña real del cliente.</p>
+          <p class="autor">Nombre del cliente</p>
+        </article>
+        <article class="resena">
+          <p class="fuente">Google</p>
+          <div class="estrellas" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></div>
+          <p>Texto de la reseña real del cliente.</p>
+          <p class="autor">Nombre del cliente</p>
+        </article>
+        <article class="resena">
+          <p class="fuente">Google</p>
+          <div class="estrellas" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></div>
+          <p>Texto de la reseña real del cliente.</p>
+          <p class="autor">Nombre del cliente</p>
+        </article>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <div class="visita-foto"><img src="img/panecillos-1280.jpg" srcset="img/panecillos-960.jpg 960w, img/panecillos-1280.jpg 1280w, img/panecillos-1920.jpg 1920w" sizes="100vw" width="8688" height="5607" alt="Panecillos rústicos enharinados envueltos en un paño" loading="lazy"></div>
+    <div class="ancho visita-texto">
+      <h2 class="titular-xl">Pásate por&nbsp;casa</h2>
+      <div class="visita-datos">
+        <address>Calle Ejemplo, 12<br>00000 Tu ciudad<br><a class="enlace" href="tel:+34000000000">000 000 000</a></address>
+        <table>
+          <caption class="oculto">Horario de la tienda</caption>
+          <tbody>
+            <tr data-dias="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+            <tr data-dias="2 3 4 5 6"><th scope="row">Martes a sábado</th><td>7:00 a 14:00<br>17:00 a 20:00</td></tr>
+            <tr data-dias="0"><th scope="row">Domingo</th><td>7:00 a 14:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <div class="pie-fila">
+      <p class="pie-nombre">Candeal</p>
+      <nav aria-label="Pie"><a class="enlace" href="#pan">El pan</a><a class="enlace" href="#hornadas">Hornadas</a><a class="enlace" href="#encargos">Encargos</a><a class="enlace" href="#inicio">Volver arriba</a></nav>
+    </div>
+    <p class="creditos" data-credits>Fotografías de Wikimedia Commons, recortadas: <a href="https://commons.wikimedia.org/wiki/File:Baker_woman%27s_hands_kneading_bread_dough.jpg">Shixart1985</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Sourdough_bread.jpg">Anasuyas</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Home_made_sourdough_cob.jpg">Fæ</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg">Andy Li</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Cardamom_buns.jpg">W.carter</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:G%C3%A2teau_sur_un_plateau_au_B%C3%A9nin_01.jpg">Adoscam</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Sourdough.jpg">Janus Sandsgaard</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg">Tomascastelazo</a> (CC BY-SA 4.0).</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
